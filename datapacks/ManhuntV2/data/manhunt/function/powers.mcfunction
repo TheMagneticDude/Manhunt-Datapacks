@@ -15,5 +15,12 @@ execute as @a if score @s power matches 6 run attribute @s minecraft:max_health 
 
 execute as @a if score @s power matches 7 run attribute @s minecraft:armor base set 10
 
+execute as @a if score @s power matches 8 run attribute @s minecraft:attack_speed base set 8
+
+execute as @a if score @s power matches 9 run attribute @s jump_strength base set 0.8
+execute as @a if score @s power matches 9 run attribute @s minecraft:safe_fall_distance base set 8
+
+execute as @a if score @s power matches 10 run attribute @s minecraft:block_break_speed base set 2.5
+
 
 
