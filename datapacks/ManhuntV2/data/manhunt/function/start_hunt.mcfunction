@@ -1,10 +1,11 @@
 scoreboard objectives setdisplay sidebar
 
 #allow hunters to jump
-execute if score Temp powerToggle matches 1 as @a[team=hunters] run attribute @s minecraft:jump_strength base reset
-execute if score Temp powerToggle matches 1 as @a[team=hunters] run attribute @s minecraft:movement_speed base reset
-execute if score Temp powerToggle matches 1 as @a[team=hunters] run attribute @s minecraft:block_break_speed base reset
-execute if score Temp powerToggle matches 1 as @a[team=hunters] run attribute @s minecraft:knockback_resistance base reset
+execute as @a[team=hunters] run attribute @s minecraft:jump_strength base reset
+execute as @a[team=hunters] run attribute @s minecraft:movement_speed base reset
+execute as @a[team=hunters] run attribute @s minecraft:block_break_speed base reset
+execute as @a[team=hunters] run attribute @s minecraft:knockback_resistance base reset
+execute if score Temp powerToggle matches 1 run function manhunt:powers
 
 #To show now tracking
 scoreboard players reset @a manhunt_tid
