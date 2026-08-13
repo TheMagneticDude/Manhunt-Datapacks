@@ -55,8 +55,12 @@ scoreboard objectives add manhunt_prev dummy
 execute unless score Temp manhunt_prev matches -2147483647.. run function manhunt:first_load
 
 scoreboard objectives add lobby trigger
+scoreboard objectives add runner trigger
+scoreboard objectives add hunter trigger
 
 scoreboard objectives add tracker_count dummy
+scoreboard objectives add victories dummy
+
 
 #movement check scoreboard
 scoreboard objectives add walk minecraft.custom:minecraft.walk_one_cm
