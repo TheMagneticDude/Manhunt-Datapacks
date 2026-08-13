@@ -9,5 +9,7 @@ execute as @a[tag=ManhuntPlayer] run attribute @s minecraft:movement_speed base 
 execute as @a[tag=ManhuntPlayer] run attribute @s minecraft:block_break_speed base set 0
 execute as @a[tag=ManhuntPlayer] run attribute @s minecraft:jump_strength base set 0
 
+
+
 #give resistance on pause
 effect give @a[tag=ManhuntPlayer] minecraft:resistance infinite 255 true 
