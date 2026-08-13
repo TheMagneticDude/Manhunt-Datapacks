@@ -1,1 +1,1 @@
-team join hunters @s
+execute if score Temp manhunt_enabled matches 0 run team join hunters @s
