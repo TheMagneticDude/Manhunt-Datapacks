@@ -54,9 +54,11 @@ team add dead "dead"
 scoreboard objectives add manhunt_prev dummy
 execute unless score Temp manhunt_prev matches -2147483647.. run function manhunt:first_load
 
+#trigger scores
 scoreboard objectives add lobby trigger
 scoreboard objectives add runner trigger
 scoreboard objectives add hunter trigger
+scoreboard objectives add start trigger
 
 scoreboard objectives add tracker_count dummy
 scoreboard objectives add victories dummy
