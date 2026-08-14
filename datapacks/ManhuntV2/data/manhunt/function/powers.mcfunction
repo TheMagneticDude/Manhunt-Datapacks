@@ -6,6 +6,7 @@ execute as @a if score @s power matches 1 run tellraw @s "You have Reach"
 
 
 execute as @a if score @s power matches 2 run attribute @s minecraft:attack_damage base set 2.5
+execute as @a if score @s power matches 2 run attribute @s minecraft:attack_knockback base set 2.5
 execute as @a if score @s power matches 2 run tellraw @s "You have Strength"
 
 
@@ -26,6 +27,7 @@ execute as @a if score @s power matches 6 run tellraw @s "You have extra health"
 
 
 execute as @a if score @s power matches 7 run attribute @s minecraft:armor base set 10
+execute as @a if score @s power matches 7 run attribute @s minecraft:knockback_resistance base set 0.5
 execute as @a if score @s power matches 7 run tellraw @s "You have armor"
 
 
@@ -35,10 +37,12 @@ execute as @a if score @s power matches 8 run tellraw @s "You have faster attack
 
 execute as @a if score @s power matches 9 run attribute @s jump_strength base set 0.8
 execute as @a if score @s power matches 9 run attribute @s minecraft:safe_fall_distance base set 8
+execute as @a if score @s power matches 9 run attribute @s minecraft:air_drag_modifier base set 0.75
 execute as @a if score @s power matches 9 run tellraw @s "You have Jump Boost"
 
 
 execute as @a if score @s power matches 10 run attribute @s minecraft:block_break_speed base set 2.5
+execute as @a if score @s power matches 10 run attribute @s minecraft:mining_efficiency base set 2.5
 execute as @a if score @s power matches 10 run tellraw @s "You have Haste"
 
 
