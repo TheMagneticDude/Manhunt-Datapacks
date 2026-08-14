@@ -1,7 +1,7 @@
 
 
-execute as @a if score @s power matches 1 run attribute @s minecraft:entity_interaction_range base set 10
-execute as @a if score @s power matches 1 run attribute @s minecraft:block_interaction_range base set 10
+execute as @a if score @s power matches 1 run attribute @s minecraft:entity_interaction_range base set 5
+execute as @a if score @s power matches 1 run attribute @s minecraft:block_interaction_range base set 5
 execute as @a if score @s power matches 1 run tellraw @s "You have Reach"
 
 
@@ -21,7 +21,7 @@ execute as @a if score @s power matches 5 run attribute @s minecraft:scale base 
 execute as @a if score @s power matches 5 run tellraw @s "You are small"
 
 
-execute as @a if score @s power matches 6 run attribute @s minecraft:max_health base set 304
+execute as @a if score @s power matches 6 run attribute @s minecraft:max_health base set 30
 execute as @a if score @s power matches 6 run tellraw @s "You have extra health"
 
 
