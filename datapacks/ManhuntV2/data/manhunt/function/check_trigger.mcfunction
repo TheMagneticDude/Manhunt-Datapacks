@@ -14,6 +14,4 @@ execute as @a[scores={start=1..}] run function manhunt:start_game
 scoreboard players set @a[scores={lobby=1..}] lobby 0
 scoreboard players set @a[scores={runner=1..}] runner 0
 scoreboard players set @a[scores={hunter=1..}] hunter 0
-
-#reset for start not included so that players cannot use it during manhunt
-#can be found in end_game
+scoreboard players set @a[scores={start=1..}] start 0
