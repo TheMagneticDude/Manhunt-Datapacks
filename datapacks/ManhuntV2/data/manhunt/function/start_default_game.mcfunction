@@ -27,6 +27,8 @@ gamemode survival @a[team=runners]
 gamemode survival @a[team=hunters]
 
 
+execute as @a store result score @s power run random roll 1..11
+execute if score Temp powerToggle matches 1 run function manhunt:powers
 
 
 
