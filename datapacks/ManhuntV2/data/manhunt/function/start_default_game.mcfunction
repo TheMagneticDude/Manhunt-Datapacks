@@ -33,4 +33,3 @@ gamemode survival @a[team=hunters]
 scoreboard players operation Starts: manhunt_display = Temp manhunt_lead
 scoreboard objectives setdisplay sidebar manhunt_display
 
-
