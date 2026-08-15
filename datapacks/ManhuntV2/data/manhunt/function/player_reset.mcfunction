@@ -7,6 +7,7 @@ effect clear @a[tag=ManhuntPlayer]
 xp set @a[tag=ManhuntPlayer] 0 levels
 xp set @a[tag=ManhuntPlayer] 0 points
 
+execute as @a run attribute @s minecraft:air_drag_modifier base reset
 execute as @a run attribute @s minecraft:armor base reset
 execute as @a run attribute @s minecraft:armor_toughness base reset
 execute as @a run attribute @s minecraft:attack_damage base reset
