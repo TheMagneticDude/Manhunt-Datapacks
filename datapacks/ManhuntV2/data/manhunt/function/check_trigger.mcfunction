@@ -3,7 +3,8 @@ scoreboard players enable @a lobby
 scoreboard players enable @a runner
 scoreboard players enable @a hunter
 scoreboard players enable @a start
-#do not enable spectator trigger for non op players
+scoreboard players enable @a spectator
+
 
 # If anyone used it, run the teleport function
 execute as @a[scores={lobby=1..}] run function manhunt:lobby
