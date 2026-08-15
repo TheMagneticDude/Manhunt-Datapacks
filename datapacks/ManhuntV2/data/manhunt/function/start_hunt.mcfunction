@@ -23,6 +23,3 @@ execute if score GameStart manhunt_runner_move_start matches 0 run title @a[tag=
 execute if score GameStart manhunt_runner_move_start matches 1 run title @a[tag=ManhuntPlayer] title {"text":"Runner has started!","bold":true,"color":"gold"}
 
 
-#run powers check once hunt started
-execute if score Temp powerToggle matches 1 run execute as @a store result score @s power run random roll 1..11
-execute if score Temp powerToggle matches 1 run function manhunt:powers
