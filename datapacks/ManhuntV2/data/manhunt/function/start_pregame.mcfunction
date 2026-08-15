@@ -7,6 +7,10 @@ execute if score GamePreview manhunt_game_preview matches 1 run tellraw @a[tag=M
 scoreboard objectives setdisplay sidebar
 function manhunt:player_reset
 
+#run powers check on game start
+execute if score Temp powerToggle matches 1 run execute as @a store result score @s power run random roll 1..11
+execute if score Temp powerToggle matches 1 run function manhunt:powers
+
 
 #start game immediatly if game preview is off
 execute if score GamePreview manhunt_game_preview matches 0 run function manhunt:start_game

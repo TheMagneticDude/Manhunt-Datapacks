@@ -15,7 +15,7 @@ execute as @a if score @s power matches 2 run tellraw @s "You have Strength"
 
 
 execute as @a if score @s power matches 3 run attribute @s minecraft:movement_speed base set 0.15
-execute as @a if score @s power matches 9 run attribute @s minecraft:air_drag_modifier base set 0.75
+execute as @a if score @s power matches 3 run attribute @s minecraft:air_drag_modifier base set 0.75
 execute as @a if score @s power matches 3 run tellraw @s "You have Speed"
 #movement
 
@@ -60,7 +60,7 @@ execute as @a if score @s power matches 10 run tellraw @s "You have Haste"
 execute as @a if score @s power matches 11 run attribute @s minecraft:water_movement_efficiency base set 1
 execute as @a if score @s power matches 11 run attribute @s minecraft:oxygen_bonus base set 2
 execute as @a if score @s power matches 11 run attribute @s minecraft:submerged_mining_speed base set 1.2
-execute as @a if score @s power matches 10 run tellraw @s "You are better in water"
+execute as @a if score @s power matches 11 run tellraw @s "You are better in water"
 
 
 
