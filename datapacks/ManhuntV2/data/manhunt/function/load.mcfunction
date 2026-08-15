@@ -58,6 +58,7 @@ execute unless score Temp manhunt_prev matches -2147483647.. run function manhun
 scoreboard objectives add lobby trigger
 scoreboard objectives add runner trigger
 scoreboard objectives add hunter trigger
+scoreboard objectives add spectator trigger
 scoreboard objectives add start trigger
 
 scoreboard objectives add tracker_count dummy
