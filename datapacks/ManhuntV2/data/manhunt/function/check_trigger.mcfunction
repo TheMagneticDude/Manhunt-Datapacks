@@ -8,6 +8,7 @@ scoreboard players enable @a start
 execute as @a[scores={lobby=1..}] run function manhunt:lobby
 execute as @a[scores={runner=1..}] run function manhunt:join_runners
 execute as @a[scores={hunter=1..}] run function manhunt:join_hunters
+execute as @a[scores={dead=1..}] run function manhunt:join_spectators
 execute as @a[scores={start=1..}] run function manhunt:start_game
 
 # Instantly clear their score so they can use it again
