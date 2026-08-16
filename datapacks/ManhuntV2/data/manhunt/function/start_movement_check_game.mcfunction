@@ -24,7 +24,8 @@ gamemode survival @a[team=runners]
 gamemode survival @a[team=hunters]
 
 
-function manhunt:player_reset
+execute as @a store result score @s power run random roll 1..11
+execute if score Temp powerToggle matches 1 run function manhunt:powers
 
 #make sure runner is facing 0 0 
 execute at @a[team=runners] run tp @a[team=runners] ~ ~ ~ 0 0
