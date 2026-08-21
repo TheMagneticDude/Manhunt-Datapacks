@@ -15,7 +15,7 @@ execute as @a if score @s power matches 2 run tellraw @s "You have Strength"
 
 
 execute as @a if score @s power matches 3 run attribute @s minecraft:movement_speed base set 0.15
-execute as @a if score @s power matches 3 run attribute @s minecraft:air_drag_modifier base set 0.75
+execute as @a if score @s power matches 3 run attribute @s minecraft:air_drag_modifier base set 0.3
 execute as @a if score @s power matches 3 run tellraw @s "You have Speed"
 #movement
 
